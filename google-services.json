@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "82367361464",
+    "project_id": "alarmapp-b5324",
+    "storage_bucket": "alarmapp-b5324.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:82367361464:android:dd69aa07676ba4f7159f4d",
+        "android_client_info": {
+          "package_name": "com.cadence.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCHT0nLakfI2DVYFKPzHovzDaDysgi8_wI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
